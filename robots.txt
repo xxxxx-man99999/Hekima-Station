@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xxxxx-man99999.github.io/Hekima-Station/sitemap.xml
